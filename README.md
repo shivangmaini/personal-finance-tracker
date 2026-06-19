@@ -190,6 +190,13 @@ This is a college mini-project. Use, fork, and learn from it freely.
 
 ## 🙏 Acknowledgements
 
+### Mentors & Sponsors
+
+- **CDAC Institute** and **SM Vita** — for teaching me the *Python for Web Programming* course, covering Python fundamentals, Flask, and SQL. The architectural patterns used throughout this project (app factory, blueprints, SQLAlchemy ORM, session-based auth) were learned there.
+- **Vidyalankar Institute** — for sponsoring my course fee and making the entire learning opportunity possible.
+
+### Open Source
+
 - **pdfplumber** for reliable PDF text extraction
 - **Hugging Face Inference API** for optional Mistral-7B categorisation fallback
 - **Bootstrap Icons** for the icon set
