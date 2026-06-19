@@ -4,3 +4,7 @@ __pycache__/
 .env
 instance/
 logs/
+uploads/
+*.pdf
+*.db
+.DS_Store
